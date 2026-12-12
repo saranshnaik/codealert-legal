@@ -1,0 +1,13 @@
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/.gitignore
+!/.nojekyll
+!/delete-account.html
+!/index.html
+!/privacy-policy.html
+!/README.md
+!/terms.html
+
+# Misc junk
+.DS_Store
+Thumbs.db
